@@ -1,0 +1,9 @@
+parameter,value
+K1,2.0
+K2,2.0
+alpha1,50.0
+alpha2,50.0
+beta,2.0
+delta_u,0.03333333333333333
+delta_v,0.03333333333333333
+gamma,2.0
